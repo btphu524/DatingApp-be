@@ -1,0 +1,6 @@
+@DatingApp_be_HostAddress = http://localhost:5244
+
+GET {{DatingApp_be_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
